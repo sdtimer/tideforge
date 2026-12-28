@@ -23,6 +23,7 @@
 - [x] 2026-12-28 完成赛事报名立项（AI Agent 赛道）
 - [x] 2026-12-28 ATO V4（98×98mm）嘉立创原生复核：网表 45 网络/220 引脚 0 差异、ERC 0 error；DRC 141 条待修（113 条为 viaSize 规则模板不匹配）→ `records/ato-v4/`
 - [ ] V4 DRC 修复清零 → 下单打板
+- [x] 2026-12-28 W2 代码链路：wish→spec/constraints/netlist/BOM 离线全通（60器件/47网络），tests/t1 七组断言 PASS；原理图在线生成待登录恢复（`--schematic` 一条命令续跑）
 - [x] 立项设计文档 → `docs/立项设计文档.md`
 - [ ] Wish Parser / 领域知识包
 - [ ] Schematic Gen / Layout Gen

@@ -1,0 +1,127 @@
+{
+ "switch_spst": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SS-12D16L3R",
+  "subPartName": "SS-12D16L3R.1"
+ },
+ "pmos_40v": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "DMP4015SK3-13",
+  "subPartName": "DMP4015SK3-13.1"
+ },
+ "r_10k": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "RMC080510K1%N",
+  "subPartName": "RMC080510K1%N.1"
+ },
+ "fuse_2a": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "0454002.MR",
+  "subPartName": "0454002.MR.1"
+ },
+ "tvs_15a": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SMAJ15A_C152121",
+  "subPartName": "SMAJ15A_C152121.1"
+ },
+ "cap_pol_470": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "EEUFR1V471",
+  "subPartName": "EEUFR1V471.1"
+ },
+ "c_100n": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "CGA0805X7R104K101MT",
+  "subPartName": "CGA0805X7R104K101MT.1"
+ },
+ "buck_5v": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "XL1509-5.0E1",
+  "subPartName": "XL1509-5.0E1.1"
+ },
+ "ind_68u": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SMDRI127-680MT",
+  "subPartName": "SMDRI127-680MT.1"
+ },
+ "cap_pol_220": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "EEUFR1V221",
+  "subPartName": "EEUFR1V221.1"
+ },
+ "c_10u": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "CC0805KRX5R8BB106",
+  "subPartName": "CC0805KRX5R8BB106.1"
+ },
+ "gate_driver": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "TC4427ACOA",
+  "subPartName": "TC4427ACOA.1"
+ },
+ "nmos_dpak": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "AOD4184A",
+  "subPartName": "AOD4184A.1"
+ },
+ "r_47": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "To-220-35W-47R-1%",
+  "subPartName": "TO-220-35W-47R-1%.1"
+ },
+ "schottky_3a": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SS34",
+  "subPartName": "SS34_C9900023345.1"
+ },
+ "r_1k": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "HoAR0805-1/8W-1KR-1%-TCR25",
+  "subPartName": "HOAR0805-1/8W-1KR-1%-TCR25.1"
+ },
+ "buffer": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SN74LVC1G17DBVR",
+  "subPartName": "SN74LVC1G17DBVR.1"
+ },
+ "schmitt_inv": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SN74LVC1G14DBVR",
+  "subPartName": "SN74LVC1G14DBVR.1"
+ },
+ "and2": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "SN74LVC1G08DCKR-JSM",
+  "subPartName": null
+ },
+ "r_4k7": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "0805W8F4701T5E",
+  "subPartName": "0805W8F4701T5E.1"
+ },
+ "devkit_left": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "ESP32-S3-DEVKITC-1-N8R8",
+  "subPartName": "ESP32-S3-DEVKITC-1-N8R8.1"
+ },
+ "devkit_right": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "ESP32-S3-DEVKITC-1-N8R8",
+  "subPartName": "ESP32-S3-DEVKITC-1-N8R8.1"
+ },
+ "pad_2": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "XH2.54-2P贴片卧式",
+  "subPartName": "XH2.54-2P贴片卧式.1"
+ },
+ "pad_3": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "XH2.54-3A",
+  "subPartName": "XH2.54-3A.1"
+ },
+ "led_any": {
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "name": "KO-0805_C9900066563",
+  "subPartName": "KO-0805.1"
+ }
+}

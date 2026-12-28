@@ -1,0 +1,972 @@
+{
+ "schema": "tideforge-netlist/1",
+ "devices": [
+  {
+   "ref": "J1",
+   "role": "devkit_left",
+   "value": "ESP32-S3-DevKitC-1 LEFT",
+   "lcsc": null,
+   "footprint": "DEVKIT_1X22",
+   "pins": {
+    "1": "+3V3",
+    "2": "+3V3",
+    "3": "",
+    "4": "GPIO4_VALVE",
+    "5": "GPIO5_OPT",
+    "6": "GPIO6_FLT",
+    "7": "GPIO7_TEMP",
+    "8": "GPIO15_PUMP1",
+    "9": "GPIO16_PUMP2",
+    "10": "GPIO17_AUX",
+    "11": "GPIO18_HIGH",
+    "12": "",
+    "13": "",
+    "14": "",
+    "15": "",
+    "16": "",
+    "17": "",
+    "18": "",
+    "19": "",
+    "20": "",
+    "21": "+5V",
+    "22": "GND"
+   },
+   "place": [
+    200,
+    150
+   ]
+  },
+  {
+   "ref": "J2",
+   "role": "devkit_right",
+   "value": "ESP32-S3-DevKitC-1 RIGHT",
+   "lcsc": null,
+   "footprint": "DEVKIT_1X22",
+   "pins": {
+    "1": "GND",
+    "21": "GND",
+    "22": "GND"
+   },
+   "place": [
+    450,
+    150
+   ]
+  },
+  {
+   "ref": "J3",
+   "role": "pad_2",
+   "value": "12V PANEL JACK",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "VIN_RAW",
+    "2": "GND"
+   },
+   "place": [
+    200,
+    550
+   ]
+  },
+  {
+   "ref": "SW1",
+   "role": "switch_spst",
+   "value": "POWER SW",
+   "lcsc": "C843368",
+   "footprint": "SW-TH",
+   "pins": {
+    "1": "VIN_RAW",
+    "2": "VIN_SW",
+    "3": ""
+   },
+   "place": [
+    350,
+    550
+   ]
+  },
+  {
+   "ref": "Q5",
+   "role": "pmos_40v",
+   "value": "DMP4015SK3 (REV PROTECT)",
+   "lcsc": "C513222",
+   "footprint": "TO-252",
+   "pins": {
+    "1": "REV_GATE",
+    "2": "VIN_RAW",
+    "3": "VIN_SW"
+   },
+   "place": [
+    500,
+    550
+   ]
+  },
+  {
+   "ref": "R22",
+   "role": "r_10k",
+   "value": "10k G-S",
+   "lcsc": "C17414",
+   "footprint": "0805",
+   "pins": {
+    "1": "REV_GATE",
+    "2": "VIN_SW"
+   },
+   "place": [
+    650,
+    550
+   ]
+  },
+  {
+   "ref": "F1",
+   "role": "fuse_2a",
+   "value": "2A SLO-BLO",
+   "lcsc": "C179005",
+   "footprint": "2410",
+   "pins": {
+    "1": "VIN_SW",
+    "2": "VIN_FUSED"
+   },
+   "place": [
+    800,
+    550
+   ]
+  },
+  {
+   "ref": "D5",
+   "role": "tvs_15a",
+   "value": "SMAJ15A",
+   "lcsc": "C152121",
+   "footprint": "SMA",
+   "pins": {
+    "1": "GND",
+    "2": "+12V"
+   },
+   "place": [
+    950,
+    550
+   ]
+  },
+  {
+   "ref": "C1",
+   "role": "cap_pol_470",
+   "value": "470uF/35V",
+   "lcsc": "C178715",
+   "footprint": "D10",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "place": [
+    1100,
+    550
+   ]
+  },
+  {
+   "ref": "C2",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "place": [
+    1250,
+    550
+   ]
+  },
+  {
+   "ref": "U1",
+   "role": "buck_5v",
+   "value": "XL1509-5.0E1",
+   "lcsc": "C61063",
+   "footprint": "SOIC-8",
+   "pins": {
+    "1": "+12V",
+    "2": "BUCK_SW",
+    "3": "GND",
+    "4": "BUCK_SW",
+    "5": "GND"
+   },
+   "place": [
+    1450,
+    550
+   ]
+  },
+  {
+   "ref": "L1",
+   "role": "ind_68u",
+   "value": "68uH/2.1A",
+   "lcsc": "C9907",
+   "footprint": "1270",
+   "pins": {
+    "1": "BUCK_SW",
+    "2": "BUCK_5V"
+   },
+   "place": [
+    1600,
+    550
+   ]
+  },
+  {
+   "ref": "C9",
+   "role": "cap_pol_220",
+   "value": "220uF/35V",
+   "lcsc": "C264063",
+   "footprint": "D8",
+   "pins": {
+    "1": "BUCK_5V",
+    "2": "GND"
+   },
+   "place": [
+    1750,
+    550
+   ]
+  },
+  {
+   "ref": "C3",
+   "role": "c_10u",
+   "value": "10uF/50V",
+   "lcsc": "C15850",
+   "footprint": "0805",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "place": [
+    1900,
+    550
+   ]
+  },
+  {
+   "ref": "C4",
+   "role": "c_10u",
+   "value": "10uF",
+   "lcsc": "C15850",
+   "footprint": "0805",
+   "pins": {
+    "1": "BUCK_5V",
+    "2": "GND"
+   },
+   "place": [
+    2050,
+    550
+   ]
+  },
+  {
+   "ref": "U6",
+   "role": "gate_driver",
+   "value": "TC4427A",
+   "lcsc": "C636886",
+   "footprint": "SOIC-8",
+   "pins": {
+    "IN1": "GPIO4_VALVE",
+    "IN2": "GPIO15_PUMP1",
+    "GND": "GND",
+    "OUT1": "DRV5_VALVE",
+    "OUT2": "DRV5_P1",
+    "VDD": "BUCK_5V"
+   },
+   "place": [
+    200,
+    850
+   ]
+  },
+  {
+   "ref": "U7",
+   "role": "gate_driver",
+   "value": "TC4427A",
+   "lcsc": "C636886",
+   "footprint": "SOIC-8",
+   "pins": {
+    "IN1": "GPIO16_PUMP2",
+    "IN2": "",
+    "GND": "GND",
+    "OUT1": "DRV5_P2",
+    "OUT2": "",
+    "VDD": "BUCK_5V"
+   },
+   "place": [
+    400,
+    850
+   ]
+  },
+  {
+   "ref": "Q1",
+   "role": "nmos_dpak",
+   "value": "AOD4184A",
+   "lcsc": "C99124",
+   "footprint": "TO-252",
+   "pins": {
+    "G": "GATE_VALVE",
+    "D": "VALVE_DRAIN",
+    "S": "GND"
+   },
+   "place": [
+    600,
+    850
+   ]
+  },
+  {
+   "ref": "R1x",
+   "role": "r_47",
+   "value": "47R",
+   "lcsc": "C17714",
+   "footprint": "0805",
+   "pins": {
+    "1": "U6.OUT1",
+    "2": "GATE_VALVE"
+   },
+   "place": [
+    680,
+    850
+   ]
+  },
+  {
+   "ref": "R1y",
+   "role": "r_10k",
+   "value": "10k",
+   "lcsc": "C17414",
+   "footprint": "0805",
+   "pins": {
+    "1": "GATE_VALVE",
+    "2": "GND"
+   },
+   "place": [
+    760,
+    850
+   ]
+  },
+  {
+   "ref": "D1f",
+   "role": "schottky_3a",
+   "value": "SS34",
+   "lcsc": "C8678",
+   "footprint": "SMA",
+   "pins": {
+    "1": "VALVE_DRAIN",
+    "2": "+12V"
+   },
+   "place": [
+    840,
+    850
+   ]
+  },
+  {
+   "ref": "J4",
+   "role": "pad_2",
+   "value": "VALVE +",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "+12V",
+    "2": ""
+   },
+   "place": [
+    920,
+    850
+   ]
+  },
+  {
+   "ref": "J5",
+   "role": "pad_2",
+   "value": "VALVE -",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "VALVE_DRAIN",
+    "2": ""
+   },
+   "place": [
+    1000,
+    850
+   ]
+  },
+  {
+   "ref": "Q2",
+   "role": "nmos_dpak",
+   "value": "AOD4184A",
+   "lcsc": "C99124",
+   "footprint": "TO-252",
+   "pins": {
+    "G": "GATE_P1",
+    "D": "PUMP1_DRAIN",
+    "S": "GND"
+   },
+   "place": [
+    900,
+    850
+   ]
+  },
+  {
+   "ref": "R2x",
+   "role": "r_47",
+   "value": "47R",
+   "lcsc": "C17714",
+   "footprint": "0805",
+   "pins": {
+    "1": "U6.OUT2",
+    "2": "GATE_P1"
+   },
+   "place": [
+    980,
+    850
+   ]
+  },
+  {
+   "ref": "R2y",
+   "role": "r_10k",
+   "value": "10k",
+   "lcsc": "C17414",
+   "footprint": "0805",
+   "pins": {
+    "1": "GATE_P1",
+    "2": "GND"
+   },
+   "place": [
+    1060,
+    850
+   ]
+  },
+  {
+   "ref": "D2f",
+   "role": "schottky_3a",
+   "value": "SS34",
+   "lcsc": "C8678",
+   "footprint": "SMA",
+   "pins": {
+    "1": "PUMP1_DRAIN",
+    "2": "+12V"
+   },
+   "place": [
+    1140,
+    850
+   ]
+  },
+  {
+   "ref": "J11",
+   "role": "pad_2",
+   "value": "P1 +",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "+12V",
+    "2": ""
+   },
+   "place": [
+    1220,
+    850
+   ]
+  },
+  {
+   "ref": "J12",
+   "role": "pad_2",
+   "value": "P1 -",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "PUMP1_DRAIN",
+    "2": ""
+   },
+   "place": [
+    1300,
+    850
+   ]
+  },
+  {
+   "ref": "Q3",
+   "role": "nmos_dpak",
+   "value": "AOD4184A",
+   "lcsc": "C99124",
+   "footprint": "TO-252",
+   "pins": {
+    "G": "GATE_P2",
+    "D": "PUMP2_DRAIN",
+    "S": "GND"
+   },
+   "place": [
+    1200,
+    850
+   ]
+  },
+  {
+   "ref": "R3x",
+   "role": "r_47",
+   "value": "47R",
+   "lcsc": "C17714",
+   "footprint": "0805",
+   "pins": {
+    "1": "U7.OUT1",
+    "2": "GATE_P2"
+   },
+   "place": [
+    1280,
+    850
+   ]
+  },
+  {
+   "ref": "R3y",
+   "role": "r_10k",
+   "value": "10k",
+   "lcsc": "C17414",
+   "footprint": "0805",
+   "pins": {
+    "1": "GATE_P2",
+    "2": "GND"
+   },
+   "place": [
+    1360,
+    850
+   ]
+  },
+  {
+   "ref": "D3f",
+   "role": "schottky_3a",
+   "value": "SS34",
+   "lcsc": "C8678",
+   "footprint": "SMA",
+   "pins": {
+    "1": "PUMP2_DRAIN",
+    "2": "+12V"
+   },
+   "place": [
+    1440,
+    850
+   ]
+  },
+  {
+   "ref": "J13",
+   "role": "pad_2",
+   "value": "P2 +",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "+12V",
+    "2": ""
+   },
+   "place": [
+    1520,
+    850
+   ]
+  },
+  {
+   "ref": "J14",
+   "role": "pad_2",
+   "value": "P2 -",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "PUMP2_DRAIN",
+    "2": ""
+   },
+   "place": [
+    1600,
+    850
+   ]
+  },
+  {
+   "ref": "J8",
+   "role": "pad_3",
+   "value": "OPT SENSOR",
+   "lcsc": null,
+   "footprint": "XH2.54-3A",
+   "pins": {
+    "1": "OPT_VCC",
+    "2": "GND",
+    "3": "OPT_SIG"
+   },
+   "place": [
+    200,
+    1250
+   ]
+  },
+  {
+   "ref": "ROPT1",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "OPT_SIG",
+    "2": "OPT_FILT"
+   },
+   "place": [
+    350,
+    1250
+   ]
+  },
+  {
+   "ref": "COPT1",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "OPT_FILT",
+    "2": "GND"
+   },
+   "place": [
+    430,
+    1250
+   ]
+  },
+  {
+   "ref": "U9",
+   "role": "buffer",
+   "value": "74LVC",
+   "lcsc": "C7836",
+   "footprint": "SOT-23-5",
+   "pins": {
+    "IN": "OPT_FILT",
+    "GND": "GND",
+    "OUT": "GPIO5_OPT",
+    "VCC": "+3V3"
+   },
+   "place": [
+    510,
+    1250
+   ]
+  },
+  {
+   "ref": "J6",
+   "role": "pad_2",
+   "value": "FLT SENSOR",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "FLT_SIG",
+    "2": "FLT_SIG",
+    "3": ""
+   },
+   "place": [
+    200,
+    1400
+   ]
+  },
+  {
+   "ref": "RFLT1",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "FLT_SIG",
+    "2": "FLT_FILT"
+   },
+   "place": [
+    350,
+    1400
+   ]
+  },
+  {
+   "ref": "CFLT1",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "FLT_FILT",
+    "2": "GND"
+   },
+   "place": [
+    430,
+    1400
+   ]
+  },
+  {
+   "ref": "U8",
+   "role": "schmitt_inv",
+   "value": "74LVC",
+   "lcsc": "C7835",
+   "footprint": "SOT-23-5",
+   "pins": {
+    "IN": "FLT_FILT",
+    "GND": "GND",
+    "OUT": "GPIO6_FLT",
+    "VCC": "+3V3"
+   },
+   "place": [
+    510,
+    1400
+   ]
+  },
+  {
+   "ref": "J20",
+   "role": "pad_2",
+   "value": "HIGH SENSOR",
+   "lcsc": null,
+   "footprint": "XH2.54-2A",
+   "pins": {
+    "1": "HIGH_SIG",
+    "2": "HIGH_SIG",
+    "3": ""
+   },
+   "place": [
+    200,
+    1550
+   ]
+  },
+  {
+   "ref": "RHIGH1",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "HIGH_SIG",
+    "2": "HIGH_FILT"
+   },
+   "place": [
+    350,
+    1550
+   ]
+  },
+  {
+   "ref": "CHIGH1",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "HIGH_FILT",
+    "2": "GND"
+   },
+   "place": [
+    430,
+    1550
+   ]
+  },
+  {
+   "ref": "U8",
+   "role": "schmitt_inv",
+   "value": "74LVC",
+   "lcsc": "C7835",
+   "footprint": "SOT-23-5",
+   "pins": {
+    "IN": "HIGH_FILT",
+    "GND": "GND",
+    "OUT": "GPIO18_HIGH",
+    "VCC": "+3V3"
+   },
+   "place": [
+    510,
+    1550
+   ]
+  },
+  {
+   "ref": "U4",
+   "role": "and2",
+   "value": "74LVC1G08",
+   "lcsc": "C7666",
+   "footprint": "SOT-23-5",
+   "pins": {
+    "A": "HIGH_OK",
+    "B": "REFILL_DRV",
+    "Y": "PUMP2_EN",
+    "GND": "GND",
+    "VCC": "+3V3"
+   },
+   "place": [
+    900,
+    1700
+   ]
+  },
+  {
+   "ref": "U5",
+   "role": "and2",
+   "value": "74LVC1G08",
+   "lcsc": "C7666",
+   "footprint": "SOT-23-5",
+   "pins": {
+    "A": "HIGH_OK",
+    "B": "VALVE_DRV",
+    "Y": "VALVE_EN",
+    "GND": "GND",
+    "VCC": "+3V3"
+   },
+   "place": [
+    1050,
+    1700
+   ]
+  },
+  {
+   "ref": "J15",
+   "role": "pad_3",
+   "value": "TEMP",
+   "lcsc": null,
+   "footprint": "XH2.54-3A",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND",
+    "3": "TEMP_DQ"
+   },
+   "place": [
+    1200,
+    1700
+   ]
+  },
+  {
+   "ref": "R7t",
+   "role": "r_4k7",
+   "value": "4.7k",
+   "lcsc": "C17673",
+   "footprint": "0805",
+   "pins": {
+    "1": "TEMP_DQ",
+    "2": "+3V3"
+   },
+   "place": [
+    1350,
+    1700
+   ]
+  },
+  {
+   "ref": "LED1",
+   "role": "led_any",
+   "value": "STATUS LED",
+   "lcsc": null,
+   "footprint": "0805",
+   "pins": {
+    "1": "LED1_A",
+    "2": "GND"
+   },
+   "place": [
+    200,
+    1950
+   ]
+  },
+  {
+   "ref": "RL1",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "LED1_A"
+   },
+   "place": [
+    680,
+    1950
+   ]
+  },
+  {
+   "ref": "LED2",
+   "role": "led_any",
+   "value": "STATUS LED",
+   "lcsc": null,
+   "footprint": "0805",
+   "pins": {
+    "1": "LED2_A",
+    "2": "GND"
+   },
+   "place": [
+    320,
+    1950
+   ]
+  },
+  {
+   "ref": "RL2",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "LED2_A"
+   },
+   "place": [
+    800,
+    1950
+   ]
+  },
+  {
+   "ref": "LED3",
+   "role": "led_any",
+   "value": "STATUS LED",
+   "lcsc": null,
+   "footprint": "0805",
+   "pins": {
+    "1": "LED3_A",
+    "2": "GND"
+   },
+   "place": [
+    440,
+    1950
+   ]
+  },
+  {
+   "ref": "RL3",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "LED3_A"
+   },
+   "place": [
+    920,
+    1950
+   ]
+  },
+  {
+   "ref": "LED4",
+   "role": "led_any",
+   "value": "STATUS LED",
+   "lcsc": null,
+   "footprint": "0805",
+   "pins": {
+    "1": "LED4_A",
+    "2": "GND"
+   },
+   "place": [
+    560,
+    1950
+   ]
+  },
+  {
+   "ref": "RL4",
+   "role": "r_1k",
+   "value": "1k",
+   "lcsc": "C17513",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "LED4_A"
+   },
+   "place": [
+    1040,
+    1950
+   ]
+  },
+  {
+   "ref": "C10",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "place": [
+    1200,
+    1950
+   ]
+  }
+ ],
+ "meta": {
+  "generator": "tideforge 0.1.0",
+  "features": {
+   "主控": "ESP32-S3-DevKitC-1 直插（默认）",
+   "补水阀": "有（关键词命中）",
+   "水泵": "双泵互锁（排水+补水）",
+   "扩展负载": "无",
+   "光电液位": "有（RC+缓冲）",
+   "浮子": "普通浮子 + 独立高位浮子（硬件联锁）",
+   "温度": "DS18B20 1-Wire",
+   "电源": "12V 输入 + 5V Buck（XL1509）",
+   "usb_isolation": false
+  }
+ }
+}

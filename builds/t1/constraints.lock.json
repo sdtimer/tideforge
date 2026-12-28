@@ -1,0 +1,34 @@
+{
+ "schema": "tideforge-constraints/1",
+ "gpio_map": {
+  "GPIO4": "12V 常闭电磁阀（高电平开阀）",
+  "GPIO5": "光电液位传感器（滤波+缓冲后）",
+  "GPIO6": "普通浮子开关（干接点）",
+  "GPIO7": "DS18B20 温度（1-Wire）",
+  "GPIO15": "水泵1 排水（低侧）",
+  "GPIO16": "水泵2 补水（低侧）",
+  "GPIO17": "扩展负载（低侧）",
+  "GPIO18": "高位浮子（硬件联锁源）"
+ },
+ "row_spacing_mm": 25.4,
+ "antenna_keepout_mm": 15,
+ "fail_safe": [
+  "gate_pulldown_10k",
+  "freewheel_local",
+  "high_float_hw_interlock",
+  "sensor_rc_schmitt",
+  "default_all_off"
+ ],
+ "power": {
+  "main_min_width_mm": 1.0,
+  "drain_min_width_mm": 1.0,
+  "fuse_a": 2,
+  "reverse_polarity": "p-mos",
+  "via_in_pad": false
+ },
+ "forbidden": [
+  "5v_probe_direct_to_gpio",
+  "software_only_high_level_protection",
+  "jumper_common_tied_to_rail"
+ ]
+}

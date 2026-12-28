@@ -1,0 +1,61 @@
+Designator,Role,Value,LCSC,Footprint,Qty,Notes
+J1,devkit_left,ESP32-S3-DevKitC-1 LEFT,,DEVKIT_1X22,,TBD-需人工核验
+J2,devkit_right,ESP32-S3-DevKitC-1 RIGHT,,DEVKIT_1X22,,TBD-需人工核验
+J3,pad_2,12V PANEL JACK,,XH2.54-2A,,TBD-需人工核验
+J4,pad_2,VALVE +,,XH2.54-2A,,TBD-需人工核验
+J5,pad_2,VALVE -,,XH2.54-2A,,TBD-需人工核验
+J11,pad_2,P1 +,,XH2.54-2A,,TBD-需人工核验
+J12,pad_2,P1 -,,XH2.54-2A,,TBD-需人工核验
+J13,pad_2,P2 +,,XH2.54-2A,,TBD-需人工核验
+J14,pad_2,P2 -,,XH2.54-2A,,TBD-需人工核验
+J6,pad_2,FLT SENSOR,,XH2.54-2A,,TBD-需人工核验
+J20,pad_2,HIGH SENSOR,,XH2.54-2A,,TBD-需人工核验
+SW1,switch_spst,POWER SW,C843368,SW-TH,,catalog
+Q5,pmos_40v,DMP4015SK3 (REV PROTECT),C513222,TO-252,,catalog
+R22,r_10k,10k G-S,C17414,0805,,catalog
+R1y,r_10k,10k,C17414,0805,,catalog
+R2y,r_10k,10k,C17414,0805,,catalog
+R3y,r_10k,10k,C17414,0805,,catalog
+F1,fuse_2a,2A SLO-BLO,C179005,2410,,catalog
+D5,tvs_15a,SMAJ15A,C152121,SMA,,catalog
+C1,cap_pol_470,470uF/35V,C178715,D10,,catalog
+C2,c_100n,100nF,C49678,0805,,catalog
+COPT1,c_100n,100nF,C49678,0805,,catalog
+CFLT1,c_100n,100nF,C49678,0805,,catalog
+CHIGH1,c_100n,100nF,C49678,0805,,catalog
+C10,c_100n,100nF,C49678,0805,,catalog
+U1,buck_5v,XL1509-5.0E1,C61063,SOIC-8,,catalog
+L1,ind_68u,68uH/2.1A,C9907,1270,,catalog
+C9,cap_pol_220,220uF/35V,C264063,D8,,catalog
+C3,c_10u,10uF/50V,C15850,0805,,catalog
+C4,c_10u,10uF,C15850,0805,,catalog
+U6,gate_driver,TC4427A,C636886,SOIC-8,,catalog
+U7,gate_driver,TC4427A,C636886,SOIC-8,,catalog
+Q1,nmos_dpak,AOD4184A,C99124,TO-252,,catalog
+Q2,nmos_dpak,AOD4184A,C99124,TO-252,,catalog
+Q3,nmos_dpak,AOD4184A,C99124,TO-252,,catalog
+R1x,r_47,47R,C17714,0805,,catalog
+R2x,r_47,47R,C17714,0805,,catalog
+R3x,r_47,47R,C17714,0805,,catalog
+D1f,schottky_3a,SS34,C8678,SMA,,catalog
+D2f,schottky_3a,SS34,C8678,SMA,,catalog
+D3f,schottky_3a,SS34,C8678,SMA,,catalog
+J8,pad_3,OPT SENSOR,,XH2.54-3A,,TBD-需人工核验
+J15,pad_3,TEMP,,XH2.54-3A,,TBD-需人工核验
+ROPT1,r_1k,1k,C17513,0805,,catalog
+RFLT1,r_1k,1k,C17513,0805,,catalog
+RHIGH1,r_1k,1k,C17513,0805,,catalog
+RL1,r_1k,1k,C17513,0805,,catalog
+RL2,r_1k,1k,C17513,0805,,catalog
+RL3,r_1k,1k,C17513,0805,,catalog
+RL4,r_1k,1k,C17513,0805,,catalog
+U9,buffer,74LVC,C7836,SOT-23-5,,catalog
+U8,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
+U8,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
+U4,and2,74LVC1G08,C7666,SOT-23-5,,catalog
+U5,and2,74LVC1G08,C7666,SOT-23-5,,catalog
+R7t,r_4k7,4.7k,C17673,0805,,catalog
+LED1,led_any,STATUS LED,,0805,,TBD-需人工核验
+LED2,led_any,STATUS LED,,0805,,TBD-需人工核验
+LED3,led_any,STATUS LED,,0805,,TBD-需人工核验
+LED4,led_any,STATUS LED,,0805,,TBD-需人工核验
