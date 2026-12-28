@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 builds/*/tmp/
+
+# 全局 gitignore 含 *.md，本仓库必须追踪文档（参赛要求）
+!*.md
