@@ -66,7 +66,8 @@ python3 -m tideforge build wishes/reef_ato.txt -o builds/t1 --schematic
 - [x] 模型运行记录：Qwen4 Max 已验证（`records/model-runs/`）；兼容矩阵待扩展
 - [ ] 在线段 .eprj3 生成跑通（待登录恢复 + 桥接空闲）
 - [x] V4.2 圆孔出线外壳试装 01 已归档，裸板与壳体的 CAD 装配检查通过。 [打印文件与装配说明](records/ato-v4.2/enclosure/圆孔出线_试装01/打印与装配.md)
-- [ ] 首样机械试装：底板排距 25.40 mm，乐鑫官方 DevKitC-1 v1.1 的 22.86 mm 排针无法直插。核对手头开发板、打印试孔板并实测合盖。 [外壳审查报告](records/ato-v4.2/enclosure/圆孔出线_试装01/审查报告.md)
+- [x] V4.2 PCB 和元件均已下单。首样计划采用成品防水盒，原 3D 打印外壳采购已取消。 [首样试装与上电检查清单](records/ato-v4.2/首样试装与上电检查清单.md)
+- [ ] 首样机械试装：核对开发板排距及针脚，底板排距为 25.40 mm。按实际防水盒检查固定、合盖净空、进线密封和带载温升。 [开发板排距复核](records/ato-v4.2/enclosure/圆孔出线_试装01/审查报告.md)
 - [ ] 板子到货后焊接并完成首样电气实测（限流上电、电压链、误开、泵电流、Wi-Fi 瞬态、VGS/VDS 尖峰）与真实水箱演示
 - [ ] W3：Layout Gen + 固件生成
 - [ ] 多模型兼容实测 ≥4 家
