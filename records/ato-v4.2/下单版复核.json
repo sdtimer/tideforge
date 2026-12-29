@@ -9,7 +9,7 @@
   },
   "drc": "0 违规（原生实时，首测即 passed 无需缓存刷新）",
   "netlist_parity": "46 网络/102 器件，原理图↔PCB 逐引脚 0 差异",
-  "vs_1643_snapshot": "网表完全一致——18:19 修改为纯布局布线（过孔 171→181），电气拓扑未变",
+  "vs_1643_snapshot": "网表完全一致；过孔 171→181",
   "safety_topology": "高位AND联锁/断线fail-safe/栅极下拉/续流/防反接钳锁/JP1无短路 全部复核通过"
  },
  "stats": {
@@ -19,6 +19,7 @@
   "board": "98x98mm"
  },
  "open_items": [
+  "首样机械试装：核对实际开发板排距和引脚，打印试孔板，确认 DC 母座、线束和合盖净空",
   "首样实测：泵/AUX 电流、保险丝配合、XL1509 纹波温升、WiFi 瞬态、MOS VGS/VDS 尖峰"
  ],
  "evidence": [
@@ -30,5 +31,22 @@
   "R28/R29 澄清：V4.2 不存在该两位号（电阻编到 R27，全部两端有网络）；此前'无连接'为误报——R28/R29 属旧版 V4.1 工程且连接正确",
   "Schematic2/PCB2 空副本已由用户删除；最终导出包验证仅含 Schematic1+PCB1，102 器件与下单版一致，PCB1 未改动"
  ],
- "final_export": "final_export_20261228.zip (370,828B, 校验通过)"
+ "final_export": "final_export_20261228.zip (370,828B, 校验通过)",
+ "mechanical_review": {
+  "enclosure_revision": "圆孔出线试装01",
+  "report": "enclosure/圆孔出线_试装01/审查报告.md",
+  "nominal_bare_pcb_fit": "通过",
+  "ordered_pcb_header_row_spacing_mm": 25.4,
+  "espressif_devkitc_1_v1_1_header_row_spacing_mm": 22.86,
+  "espressif_devkitc_1_v1_1_direct_fit": false,
+  "physical_assembly": "待实物验证",
+  "ordered_pcb_h2_center_mm": [
+   53.0,
+   4.5
+  ],
+  "earlier_1711_export_h2_center_mm": [
+   94.4,
+   23.0
+  ]
+ }
 }
