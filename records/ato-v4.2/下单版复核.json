@@ -1,5 +1,5 @@
 {
- "title": "V4.2 下单版复核（2026-12-28）",
+ "title": "V4.2 下单版复核（2026-12-28，含收尾更正）",
  "conclusion": "PASS - 可下单/已下单",
  "ordered_at": "2026-12-28 (用户已下单打板)",
  "checks": {
@@ -19,14 +19,16 @@
   "board": "98x98mm"
  },
  "open_items": [
-  "R28/R29 无连接（未放置或预留位号，不影响下单版）",
-  "Schematic2/PCB2 空副本建议后续版本删除",
-  "3 条 ATTRMATCHCODE 外观警告",
   "首样实测：泵/AUX 电流、保险丝配合、XL1509 纹波温升、WiFi 瞬态、MOS VGS/VDS 尖峰"
  ],
  "evidence": [
   "ordered_native_check.json",
   "ordered_sch_nets.json",
   "sch_nets.json(16:43快照)"
- ]
+ ],
+ "corrections_20261228eod": [
+  "R28/R29 澄清：V4.2 不存在该两位号（电阻编到 R27，全部两端有网络）；此前'无连接'为误报——R28/R29 属旧版 V4.1 工程且连接正确",
+  "Schematic2/PCB2 空副本已由用户删除；最终导出包验证仅含 Schematic1+PCB1，102 器件与下单版一致，PCB1 未改动"
+ ],
+ "final_export": "final_export_20261228.zip (370,828B, 校验通过)"
 }

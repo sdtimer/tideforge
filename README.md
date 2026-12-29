@@ -60,6 +60,7 @@ python3 -m tideforge build wishes/reef_ato.txt -o builds/t1 --schematic
 - [x] 2026-12-28 V4 原生复核：网表 0 差异；DRC 141 条定性（113 为规则模板问题）→ `records/ato-v4/`
 - [x] 2026-12-28 V4.2 独立复核通过：DRC 0 / 46 网络 102 器件 0 差异 / 安全拓扑逐项核对 → `records/ato-v4.2/`
 - [x] 2026-12-28 **V4.2 下单版复核通过并已下单打板**：网表与复核快照完全一致（纯布线修改，过孔 171→181）；工程快照+证据存档 `records/ato-v4.2/ordered_*`
+- [x] 2026-12-28 V4.2 收尾：Schematic2/PCB2 空副本已删（最终导出包验证）；R28/R29 澄清为旧版位号（V4.2 电阻 R1–R27 全部连接正确）→ `records/ato-v4.2/final_export_20261228.zip`
 - [x] 2026-12-28 W2 流水线：wish→spec/constraints/netlist/BOM 离线全通（60 器件/47 网络）；T1–T4 ALL PASS
 - [x] 2026-12-28 审查门禁规则库（4 规则）+ 缺陷夹具 + 增量改版引擎 + Skill 交付形态
 - [x] 模型运行记录：Qwen4 Max 已验证（`records/model-runs/`）；兼容矩阵待扩展
