@@ -1,0 +1,32 @@
+{
+ "title": "V4.2 下单版复核（2026-12-28）",
+ "conclusion": "PASS - 可下单/已下单",
+ "ordered_at": "2026-12-28 (用户已下单打板)",
+ "checks": {
+  "erc": {
+   "Schematic1": "0 error / 3 warn(ATTRMATCHCODE)",
+   "Schematic2": "0 (空副本)"
+  },
+  "drc": "0 违规（原生实时，首测即 passed 无需缓存刷新）",
+  "netlist_parity": "46 网络/102 器件，原理图↔PCB 逐引脚 0 差异",
+  "vs_1643_snapshot": "网表完全一致——18:19 修改为纯布局布线（过孔 171→181），电气拓扑未变",
+  "safety_topology": "高位AND联锁/断线fail-safe/栅极下拉/续流/防反接钳锁/JP1无短路 全部复核通过"
+ },
+ "stats": {
+  "components": 102,
+  "vias": 181,
+  "pours": "双面 GND",
+  "board": "98x98mm"
+ },
+ "open_items": [
+  "R28/R29 无连接（未放置或预留位号，不影响下单版）",
+  "Schematic2/PCB2 空副本建议后续版本删除",
+  "3 条 ATTRMATCHCODE 外观警告",
+  "首样实测：泵/AUX 电流、保险丝配合、XL1509 纹波温升、WiFi 瞬态、MOS VGS/VDS 尖峰"
+ ],
+ "evidence": [
+  "ordered_native_check.json",
+  "ordered_sch_nets.json",
+  "sch_nets.json(16:43快照)"
+ ]
+}

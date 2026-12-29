@@ -59,10 +59,12 @@ python3 -m tideforge build wishes/reef_ato.txt -o builds/t1 --schematic
 - [x] 2026-12-28 完成赛事报名立项（AI Agent 赛道）
 - [x] 2026-12-28 V4 原生复核：网表 0 差异；DRC 141 条定性（113 为规则模板问题）→ `records/ato-v4/`
 - [x] 2026-12-28 V4.2 独立复核通过：DRC 0 / 46 网络 102 器件 0 差异 / 安全拓扑逐项核对 → `records/ato-v4.2/`
+- [x] 2026-12-28 **V4.2 下单版复核通过并已下单打板**：网表与复核快照完全一致（纯布线修改，过孔 171→181）；工程快照+证据存档 `records/ato-v4.2/ordered_*`
 - [x] 2026-12-28 W2 流水线：wish→spec/constraints/netlist/BOM 离线全通（60 器件/47 网络）；T1–T4 ALL PASS
 - [x] 2026-12-28 审查门禁规则库（4 规则）+ 缺陷夹具 + 增量改版引擎 + Skill 交付形态
 - [x] 模型运行记录：Qwen4 Max 已验证（`records/model-runs/`）；兼容矩阵待扩展
 - [ ] 在线段 .eprj3 生成跑通（待登录恢复 + 桥接空闲）
+- [ ] 板子到货：焊接 + 首样实测（限流上电→电压链→误开→泵电流→WiFi 瞬态→VGS/VDS 尖峰）+ 真实水箱演示
 - [ ] W3：Layout Gen + 固件生成
 - [ ] 多模型兼容实测 ≥4 家
 - [ ] 实物打样 + 真实水箱演示视频

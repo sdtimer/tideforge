@@ -1,0 +1,1 @@
+{"ok":true,"value":{"erc":{"Schematic1":{"n":3,"errors":0,"rules":["ATTRMATCHCODE"]},"Schematic2":{"n":0,"errors":0,"rules":[]}},"drc1":{"state":"passed","total":0},"violations":[],"comps":102,"vias":181,"pours":[{"net":"GND","layer":1},{"net":"GND","layer":2}]},"logs":[],"durationMs":6750}
