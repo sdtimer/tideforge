@@ -1,0 +1,28 @@
+{
+ "board": {
+  "module_projection": {
+   "bbox": [
+    11,
+    5,
+    39,
+    68
+   ],
+   "standoff_mm": 8.5
+  }
+ },
+ "components": [
+  {
+   "ref": "J3",
+   "role": "dc_jack",
+   "height_mm": 11,
+   "bbox_mm": [
+    21.5,
+    1,
+    30.5,
+    16
+   ]
+  }
+ ],
+ "jumpers": [],
+ "copper": []
+}

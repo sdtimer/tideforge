@@ -1,0 +1,26 @@
+{
+ "board": {
+  "antenna_keepout": {
+   "bbox": [
+    11,
+    0,
+    39,
+    10.5
+   ]
+  }
+ },
+ "copper": [
+  {
+   "net": "GND",
+   "layer": "B",
+   "bbox_mm": [
+    0.3,
+    0.3,
+    45.7,
+    87.7
+   ]
+  }
+ ],
+ "components": [],
+ "jumpers": []
+}

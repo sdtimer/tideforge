@@ -610,7 +610,7 @@
    ]
   },
   {
-   "ref": "U9",
+   "ref": "U8",
    "role": "buffer",
    "value": "74LVC",
    "lcsc": "C7836",
@@ -673,7 +673,7 @@
    ]
   },
   {
-   "ref": "U8",
+   "ref": "U9",
    "role": "schmitt_inv",
    "value": "74LVC",
    "lcsc": "C7835",
@@ -736,7 +736,7 @@
    ]
   },
   {
-   "ref": "U8",
+   "ref": "U10",
    "role": "schmitt_inv",
    "value": "74LVC",
    "lcsc": "C7835",

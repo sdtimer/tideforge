@@ -1,0 +1,21 @@
+{
+  "schema": "tideforge-compatibility/1",
+  "work_version": "0.1.0",
+  "test_suite": "tests/run_all.py (T1-T4, offline replay)",
+  "vendors": [
+    {
+      "vendor": "阿里云（通义千问）",
+      "model": "qwen4-max",
+      "host": "pi (SKILL.md)",
+      "verified": true,
+      "date": "2026-12-28",
+      "record": "records/model-runs/qwen4-max.md",
+      "samples": ["555-practice-e2e", "v4.2-readonly-review", "w2-pipeline-t1-t4"]
+    },
+    {"vendor": "Anthropic", "model": "claude (待定版本)", "verified": false, "note": "待实测"},
+    {"vendor": "OpenAI", "model": "gpt (待定版本)", "verified": false, "note": "待实测"},
+    {"vendor": "DeepSeek", "model": "deepseek (待定版本)", "verified": false, "note": "待实测"},
+    {"vendor": "Google", "model": "gemini (待定版本)", "verified": false, "note": "待实测"},
+    {"vendor": "Moonshot", "model": "kimi (待定版本)", "verified": false, "note": "待实测"}
+  ]
+}

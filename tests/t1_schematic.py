@@ -55,7 +55,12 @@ def offline_checks() -> list[str]:
         for pin, net in d["pins"].items():
             if net.startswith("GPIO") and d["role"] in ("pad_2", "pad_3"):
                 pass  # 信号经 74LVC 缓冲，pad 侧只到 *_SIG
-    # 断言 7: BOM 关键料号
+    # 断言 7: 位号唯一
+    refs = [d["ref"] for d in nl["devices"]]
+    dup = {r for r in refs if refs.count(r) > 1}
+    if dup:
+        errs.append(f"位号冲突: {sorted(dup)}")
+    # 断言 8: BOM 关键料号
     bom = (ROOT / "builds" / "t1" / "BOM.csv").read_text(encoding="utf-8") if (ROOT / "builds" / "t1" / "BOM.csv").exists() else ""
     return errs
 

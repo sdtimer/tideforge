@@ -1,0 +1,16 @@
+{
+ "board": {},
+ "jumpers": [
+  {
+   "ref": "JP1",
+   "common": "2",
+   "pads": {
+    "1": "+3V3",
+    "2": "+3V3",
+    "3": "+5V"
+   }
+  }
+ ],
+ "components": [],
+ "copper": []
+}

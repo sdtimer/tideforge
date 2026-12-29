@@ -1,0 +1,98 @@
+{
+ "board": {
+  "module_projection": {
+   "bbox": [
+    11,
+    5,
+    39,
+    68
+   ],
+   "standoff_mm": 8.5
+  },
+  "antenna_keepout": {
+   "bbox": [
+    61,
+    0,
+    90,
+    11.5
+   ]
+  }
+ },
+ "jumpers": [
+  {
+   "ref": "JP1",
+   "common": "2",
+   "pads": {
+    "1": "+3V3",
+    "2": "OPT_VCC",
+    "3": "BUCK_5V"
+   }
+  }
+ ],
+ "components": [
+  {
+   "ref": "J3",
+   "role": "wire_pad",
+   "height_mm": 2,
+   "bbox_mm": [
+    2,
+    86,
+    12,
+    92
+   ]
+  }
+ ],
+ "copper": [
+  {
+   "net": "GND",
+   "layer": "B",
+   "bbox_mm": [
+    0,
+    12,
+    98,
+    98
+   ]
+  },
+  {
+   "net": "GND",
+   "layer": "B",
+   "bbox_mm": [
+    0,
+    0,
+    60,
+    11.5
+   ]
+  },
+  {
+   "net": "GND",
+   "layer": "B",
+   "bbox_mm": [
+    91,
+    0,
+    98,
+    11.5
+   ]
+  }
+ ],
+ "netlist": {
+  "devices": [
+   {
+    "ref": "Q1",
+    "role": "nmos_dpak",
+    "pins": {
+     "G": "GATE_VALVE",
+     "D": "VALVE_DRAIN",
+     "S": "GND"
+    }
+   },
+   {
+    "ref": "R2",
+    "role": "r_10k",
+    "pins": {
+     "1": "GATE_VALVE",
+     "2": "GND"
+    }
+   }
+  ]
+ }
+}

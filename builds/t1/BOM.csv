@@ -49,9 +49,9 @@ RL1,r_1k,1k,C17513,0805,,catalog
 RL2,r_1k,1k,C17513,0805,,catalog
 RL3,r_1k,1k,C17513,0805,,catalog
 RL4,r_1k,1k,C17513,0805,,catalog
-U9,buffer,74LVC,C7836,SOT-23-5,,catalog
-U8,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
-U8,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
+U8,buffer,74LVC,C7836,SOT-23-5,,catalog
+U9,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
+U10,schmitt_inv,74LVC,C7835,SOT-23-5,,catalog
 U4,and2,74LVC1G08,C7666,SOT-23-5,,catalog
 U5,and2,74LVC1G08,C7666,SOT-23-5,,catalog
 R7t,r_4k7,4.7k,C17673,0805,,catalog

@@ -1,0 +1,12 @@
+{
+ "jp1_short": [
+  "R-JMP-01"
+ ],
+ "mech_interference": [
+  "R-MECH-01"
+ ],
+ "antenna_copper": [
+  "R-ANT-01"
+ ],
+ "clean_board": []
+}

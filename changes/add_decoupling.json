@@ -1,0 +1,36 @@
+{
+ "note": "增量改版：为 3V3 与 BUCK_5V 增加本地去耦（不改任何锁定约束）",
+ "add_devices": [
+  {
+   "ref": "C18",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "place": [
+    1300,
+    900
+   ]
+  },
+  {
+   "ref": "C19",
+   "role": "c_100n",
+   "value": "100nF",
+   "lcsc": "C49678",
+   "footprint": "0805",
+   "pins": {
+    "1": "BUCK_5V",
+    "2": "GND"
+   },
+   "place": [
+    1400,
+    900
+   ]
+  }
+ ],
+ "remove_refs": []
+}

@@ -131,11 +131,11 @@ def build_netlist(features: dict) -> dict:
     if features.get("浮子", "") != "无":
         sens.append(("FLT", "J6", "GPIO6_FLT", "schmitt_inv", ""))
         sens.append(("HIGH", "J20", "GPIO18_HIGH", "schmitt_inv", ""))
-    for tag, pad, gpio, gate_kind, vcc_net in sens:
+    for si, (tag, pad, gpio, gate_kind, vcc_net) in enumerate(sens):
         d.append(_dev(pad, "pad_3" if tag == "OPT" else "pad_2", f"{tag} SENSOR", {"1": vcc_net or f"{tag}_SIG", "2": "GND" if tag == "OPT" else f"{tag}_SIG", "3": f"{tag}_SIG" if tag == "OPT" else ""}, [x0, y]))
         d.append(_dev(f"R{tag}1", "r_1k", "1k", {"1": f"{tag}_SIG", "2": f"{tag}_FILT"}, [x0 + 150, y]))
         d.append(_dev(f"C{tag}1", "c_100n", "100nF", {"1": f"{tag}_FILT", "2": "GND"}, [x0 + 230, y]))
-        d.append(_dev(f"U{'89'[tag == 'OPT']}", gate_kind, "74LVC", {"IN": f"{tag}_FILT", "GND": "GND", "OUT": gpio, "VCC": "+3V3"}, [x0 + 310, y]))
+        d.append(_dev(f"U{8 + si}", gate_kind, "74LVC", {"IN": f"{tag}_FILT", "GND": "GND", "OUT": gpio, "VCC": "+3V3"}, [x0 + 310, y]))
         y += 150
 
     # 高位联锁：HIGH_OK = NOT(HIGH) AND ...（AND 切断 REFILL_DRV/VALVE_DRV）

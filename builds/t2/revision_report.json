@@ -1,0 +1,28 @@
+{
+ "note": "增量改版：为 3V3 与 BUCK_5V 增加本地去耦（不改任何锁定约束）",
+ "added": [
+  "C18",
+  "C19"
+ ],
+ "removed": [],
+ "assertions": [
+  {
+   "name": "constraints_unchanged",
+   "pass": true
+  },
+  {
+   "name": "gate_nets_preserved",
+   "pass": true
+  },
+  {
+   "name": "gpio_nets_preserved",
+   "pass": true
+  },
+  {
+   "name": "no_probe_direct_gpio",
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "affected_only": true
+}
